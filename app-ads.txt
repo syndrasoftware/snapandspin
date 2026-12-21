@@ -1,0 +1,2 @@
+# Add your Google AdMob publisher line here once your AdMob account is linked, e.g.:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
